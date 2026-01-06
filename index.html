@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Advanced Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Task Manager</h1>
+
+    <!-- Input Section -->
+    <div class="input-box">
+      <input type="text" id="taskInput" placeholder="Enter task..." />
+      <button id="addBtn">Add</button>
+    </div>
+
+    <!-- Search & Dark/Light Mode Toggle -->
+    <div class="top-controls">
+      <input type="text" id="searchInput" placeholder="Search tasks..." />
+      <button id="modeToggleBtn">🌙 Dark Mode</button>
+    </div>
+
+    <!-- Filters with Titles -->
+    <div class="filters-title">Status Filter:</div>
+    <div class="filters">
+      <button id="filterAll">All</button>
+      <button id="filterPending">Pending</button>
+      <button id="filterCompleted">Completed</button>
+    </div>
+
+    <div class="filters-title">Priority Filter:</div>
+    <div class="filters">
+      <button id="priorityAll">All</button>
+      <button id="priorityHigh">High</button>
+      <button id="priorityMedium">Medium</button>
+      <button id="priorityLow">Low</button>
+    </div>
+
+    <!-- Task count -->
+    <div id="taskCount">0 tasks left</div>
+
+    <!-- Task list -->
+    <ul id="taskList"></ul>
+
+    <!-- Undo -->
+    <button id="undoBtn">Undo Last Delete</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
